@@ -1,5 +1,5 @@
 ## 작업 순서
-1. 메인 브랜치 최신화: 항상 작업 시작 전에 main (또는 develop) 브랜치의 최신 코드를 가져옵니다.
+1. main 브랜치 최신화: 항상 작업 시작 전에 main의 최신 코드를 가져옵니다.
 ```
 git checkout main
 git pull origin main
